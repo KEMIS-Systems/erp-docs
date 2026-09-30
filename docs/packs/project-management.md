@@ -20,8 +20,10 @@ Plano para equipes que organizam o trabalho em demandas e tarefas, com categoriz
 
 ### Gestão de Projetos
 
-* **Demandas** _(manual deste módulo ainda não publicado)_
-* **Tarefas** _(manual deste módulo ainda não publicado)_
-* **Categorias** _(manual deste módulo ainda não publicado)_
-* **Configurações** _(manual deste módulo ainda não publicado)_
-* **Dashboard** _(manual deste módulo ainda não publicado)_
+* [Demandas](../project-management/demands/index.md)
+* [Tarefas](../project-management/tasks.md)
+* [Categorias](../project-management/categories.md)
+* [Configurações](../project-management/settings.md)
+* [Dashboard](../project-management/dashboard.md)
+
+Veja também a [visão geral do módulo](../project-management/index.md).

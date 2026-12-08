@@ -44,7 +44,6 @@ Lista as categorias funcionais do cliente, em ordem alfabética pelo nome, salvo
 | bco | Trecho do campo `bco` |
 | course_id | `id` de um curso: devolve só as categorias funcionais que ainda **não** exigem o curso |
 | file_type_id | `id` de uma categoria de arquivo: devolve só as que ainda **não** a exigem |
-| medical_examination_id | `id` de um exame: devolve só as que ainda **não** o exigem |
 | column | Coluna para ordenar: `role`, `code`, `bco`, `description`, `created_at`, `updated_at`, `user_create_name`, `user_update_name` |
 | order | Sentido da ordenação: `asc` ou `desc` |
 | per_page | Quantidade de registros por página |

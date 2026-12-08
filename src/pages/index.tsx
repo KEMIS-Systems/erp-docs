@@ -20,6 +20,12 @@ function HomepageHeader() {
           <Link className="button button--secondary button--lg" to="/docs/intro">
             Ver o manual
           </Link>
+          <Link className="button button--secondary button--lg" to="/api">
+            Ver a API
+          </Link>
+          <Link className="button button--secondary button--lg" to="/mcp">
+            Conectar sua IA (MCP)
+          </Link>
           <Link className="button button--secondary button--lg" href="https://kemis.app">
             Ir para o sistema
           </Link>
@@ -33,7 +39,7 @@ export default function Home(): ReactNode {
   return (
     <Layout
       title="Documentação"
-      description="Manual do KEMIS ERP: como usar cada módulo e cada página do sistema.">
+      description="Manual do KEMIS ERP: como usar cada módulo e cada página do sistema, a API e a conexão com assistentes de IA pelo MCP.">
       <HomepageHeader />
     </Layout>
   );

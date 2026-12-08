@@ -66,6 +66,29 @@ const config: Config = {
         sidebarPath: './sidebarsSupplierPortal.ts',
       },
     ],
+    // Instância de docs separada para a API do ERP: conteúdo em api-docs/,
+    // rotas em /api/..., acessada pelo link de topo "API" e nunca pelo
+    // sidebar do Manual (mesmo desenho do Portal do Fornecedor).
+    [
+      '@docusaurus/plugin-content-docs',
+      {
+        id: 'api',
+        path: 'api-docs',
+        routeBasePath: 'api',
+        sidebarPath: './sidebarsApi.ts',
+      },
+    ],
+    // Instância de docs separada para o MCP (assistente de IA): conteúdo em
+    // mcp-docs/, rotas em /mcp/..., acessada pelo link de topo "MCP".
+    [
+      '@docusaurus/plugin-content-docs',
+      {
+        id: 'mcp',
+        path: 'mcp-docs',
+        routeBasePath: 'mcp',
+        sidebarPath: './sidebarsMcp.ts',
+      },
+    ],
   ],
 
   themeConfig: {
@@ -94,6 +117,20 @@ const config: Config = {
           label: 'Portal do Fornecedor',
         },
         {
+          type: 'docSidebar',
+          docsPluginId: 'api',
+          sidebarId: 'apiSidebar',
+          position: 'left',
+          label: 'API',
+        },
+        {
+          type: 'docSidebar',
+          docsPluginId: 'mcp',
+          sidebarId: 'mcpSidebar',
+          position: 'left',
+          label: 'MCP',
+        },
+        {
           href: 'https://kemis.app',
           label: 'Ir para o KEMIS ERP',
           position: 'right',
@@ -108,6 +145,8 @@ const config: Config = {
           items: [
             {label: 'Manual ERP', to: '/docs/intro'},
             {label: 'Portal do Fornecedor', to: '/supplier-portal'},
+            {label: 'API', to: '/api'},
+            {label: 'MCP (assistente de IA)', to: '/mcp'},
           ],
         },
         {

@@ -268,5 +268,4 @@ assinatura (a versão assinada, quando concluída).
 **Resposta** (200): o conteúdo do arquivo para download. 204 se o arquivo ainda não foi
 enviado, 401 se é privado e o usuário não tem nível 3, 404 se não for encontrado.
 
-Exclusões, envio de arquivos, importação, relatórios e ações em massa desta tela não fazem parte
-desta referência.
+Exclusões, envio de arquivos e ações em massa desta tela não fazem parte desta referência.

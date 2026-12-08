@@ -218,7 +218,7 @@ funções é recalculada em segundo plano.
 | contract_id | Não | Número inteiro | `id` do contrato (lista de apoio `courses/contracts`) |
 | changed | Não | Booleano | `true` usa a `validity` informada em vez da validade do curso |
 | validity | Não | Número inteiro | Validade em meses, quando `changed` é `true` |
-| requirement_level_id | Não | Número inteiro | Nível de exigência. Padrão `2` |
+| requirement_level_id | Não | Número inteiro | Nível de exigência. Padrão `2` (`required`) |
 
 **Resposta** (201): o último vínculo gravado.
 

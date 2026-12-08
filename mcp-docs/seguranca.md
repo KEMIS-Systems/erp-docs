@@ -41,6 +41,7 @@ A confirmação cobre:
 | Cadastrar ou alterar colaborador | Sincroniza com o Meus Treinamentos e, no cadastro, com o Pedagogo |
 | Sincronizar colaborador com a Kognes; reenviar link de assinatura | Kognes; provedor de assinatura, e-mail ou WhatsApp |
 | Cadastrar ou alterar treinamento | Matrícula automática na Kognes e, ao concluir, envio do certificado para assinatura (se o cliente usar esse envio automático) |
+| Guardar certificado com envio para assinatura; conferir a conclusão no Moodle | Provedor de assinatura e e-mail; Moodle, e a conclusão pode enviar o certificado para assinatura |
 | Matricular treinamento na Kognes; exportar curso para a Kognes | Kognes |
 | Enviar solicitação ao Pedagogo; gerar treinamento ou solicitação a partir de um vencimento | Pedagogo ou Kognes |
 | Enviar link de treinamento externo | E-mail ou WhatsApp ao aluno, sempre no contato já cadastrado |

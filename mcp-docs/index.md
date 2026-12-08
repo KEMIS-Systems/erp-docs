@@ -75,7 +75,7 @@ e só executa depois que você confirma (veja
 | Grupos | sim | sim | — |
 | Instrutores | sim, com cursos | sim, ativar e inativar, link de assinatura | — |
 | Cursos | sim, com integrações | cursos, instrutores, categorias funcionais, conteúdo programático | exportar para a Kognes |
-| Treinamentos | sim, com log | log, assinatura, certificado, matriz, status da integração | cadastrar e alterar treinamento, matricular na Kognes |
+| Treinamentos | sim, com log | log, documento de assinatura, certificado, matriz | cadastrar e alterar treinamento, matricular na Kognes, enviar certificado para assinatura, conferir a conclusão no Moodle |
 | Matriz de treinamento | sim | sim | — |
 | Solicitações | sim | sim | criar com envio ao Pedagogo, enviar ao Pedagogo |
 | Treinamento externo | sim, com painel | — | enviar o link por e-mail ou WhatsApp |
